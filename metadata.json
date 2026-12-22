@@ -1,0 +1,6 @@
+{
+  "name": "UniSchedule",
+  "description": "Digital Timetable and Classroom Allocation System with automated constraint-based scheduling, smart classroom allocation, real-time conflict detection, role-based dashboards, and PDF/Excel exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
